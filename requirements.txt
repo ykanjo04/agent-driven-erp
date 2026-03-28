@@ -1,0 +1,29 @@
+# ==============================================================================
+# Dependencies for the Helios Dynamics Agent-Driven ERP System
+# ==============================================================================
+
+# --- Core Frameworks ---
+fastapi==0.111.0
+uvicorn==0.30.1
+streamlit==1.36.0
+
+# --- LangChain Core & Integrations ---
+langchain==0.2.5
+langchain-google-genai==1.0.6
+langchain-community==0.2.5
+
+# --- Vector Store & Embeddings (RAG) ---
+faiss-cpu==1.8.0
+sentence-transformers==3.0.1
+
+# --- Database & Environment ---
+SQLAlchemy==2.0.31
+python-dotenv==1.0.1
+
+# --- Data Validation & HTTP ---
+pydantic==2.7.4
+requests==2.32.3
+
+# --- Google Auth (required by langchain-google-genai) ---
+google-auth-httplib2==0.2.0
+google-api-python-client==2.134.0
